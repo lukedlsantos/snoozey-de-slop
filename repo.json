@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-de-slop",
+  "description": "Claude skill: strip the AI tells from a draft, score it on five local checks and trace every fact to a source.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "editing",
+    "ai-writing",
+    "copywriting",
+    "fact-checking",
+    "humanizer"
+  ]
+}
